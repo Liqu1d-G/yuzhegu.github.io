@@ -280,14 +280,33 @@ tr.heading {
 img {
 	border: currentColor; border-image: none; height: auto; max-width: 100%;
 }
-.profile-table {
+.profile-table,
+.profile-table tbody {
+	display: block;
+	width: 100%;
+}
+.profile-table tr {
+	display: flex;
+	align-items: flex-start;
 	width: 100%;
 }
 .profile-info {
-	width: 70%;
+	display: block;
+	flex: 0 1 auto;
+	width: auto;
 }
 .profile-photo {
-	text-align: center; vertical-align: top; width: 180px;
+	display: flex;
+	flex: 1 0 auto;
+	justify-content: flex-end;
+	align-items: flex-start;
+	padding: 16px 60px 0 24px;
+	width: auto;
+}
+.profile-photo img {
+	display: block;
+	width: 176px;
+	height: auto;
 }
 table.imgtable {
 	border: currentColor; border-image: none; text-align: left;
@@ -368,7 +387,9 @@ table.pub_table tr {
 		word-break: break-word;
 	}
 	.profile-photo {
+		display: block;
 		margin-top: 0.6em;
+		padding: 0;
 		text-align: left;
 	}
 	.profile-photo img {
